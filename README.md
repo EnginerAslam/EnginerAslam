@@ -1,42 +1,48 @@
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=800&center=true&vCenter=true&width=900&lines=Hi%2C+I'm+Enginer+Aslam+%7C+PromptMaker;AI+Video+%26+Cartoon+Prompts;Open-Source+Story+Packs;Learning+%26+Sharing+on+GitHub)](https://git.io/typing-svg)
-
-# 👋 Enginer Aslam  
-**Creative AI Prompt Maker | Storyteller | Content Innovator**
+# 📖 Cartoon Story Prompts
+✨ *Open-source Cartoon Stories & Kids Scripts | Urdu + English*
 
 ---
 
 ## 🌟 About (میرے بارے میں)
-- 🤖 AI Prompts for **Videos & Cartoons**  
-- 📚 Open-Source **Story Packs**  
-- 🇵🇰 Urdu + English (Bilingual)
+- 🎬 AI-based **Cartoon Story Prompts**
+- 👦 Fun & Creative **Kids Scripts**
+- 🌍 Urdu + English (Bilingual)
 
 ---
 
-## 🛠️ Skills & Tools
-![AI](https://img.shields.io/badge/AI-Prompt%20Engineering-blue?style=for-the-badge&logo=openai)
-![Storytelling](https://img.shields.io/badge/Creative-Storytelling-orange?style=for-the-badge)
-![Writing](https://img.shields.io/badge/Content-Writing-green?style=for-the-badge)
-![Bilingual](https://img.shields.io/badge/Urdu%20%2B%20English-Bilingual-lightgrey?style=for-the-badge)
+## 🧒 Sample Story Prompt (Example)
+**Title:** The Talking Cat 🐱  
+**Prompt:** "A cute cat who suddenly learns to talk 🤯.  
+He helps kids with their homework 📚, teaches kindness 💖, and makes funny jokes 😂."
 
 ---
 
 ## 🚀 Current Focus
-- 🎬 Video Prompts for **YouTube & Social**  
-- 👦 Kids Cartoon **ideas & scripts**  
-- 📦 Open-source **prompt packs**
+- 🎨 Short cartoon scripts for **YouTube Kids**
+- 📖 Fun bedtime stories (Urdu + English)
+- 🤖 AI-powered storytelling ideas
 
 ---
 
-## 📌 Featured Repos
-- [video-prompts](https://github.com/EnginerAslam/video-prompts) *(coming soon)*  
-- [cartoon-story-prompts](https://github.com/EnginerAslam/cartoon-story-prompts) *(coming soon)*  
+## 📂 Story Prompts Collection
+- ✈️ [Flying School Bag](flying-school-bag.md)  
+- 🌙 [The Singing Moon](singing-moon.md)  
+- 📚 [The Invisible Library](invisible-library.md)  
+- 👟 [Time-Travel Shoes](time-travel-shoes.md)  
+
+---
+
+## 📌 Featured Prompt Packs
+- 🐻 *Animal Adventures*  
+- 🚀 *Space Kids Stories*  
+- 🎩 *Magic & Fantasy*  
 
 ---
 
 ## 🌐 Contact
-- ✉️ **Email:** [aslam4291.eng@gmail.com](mailto:aslam4291.eng@gmail.com)  
-- 🐙 **GitHub:** [@EnginerAslam](https://github.com/EnginerAslam)
+- ✉️ **Email:** aslam4291.eng@gmail.com  
+- 🐙 **GitHub:** [@EnginerAslam](https://github.com/EnginerAslam)  
 
 ---
 
-✨ *"Turning ideas into AI-powered creativity!"*
+✨ *"Bringing joy to kids with creative AI-powered stories!"*
